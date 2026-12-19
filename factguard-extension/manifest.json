@@ -1,0 +1,22 @@
+
+{
+  "manifest_version": 3,
+  "name": "FactGuard AI",
+  "version": "1.0.0",
+  "description": "Improve prompts in ChatGPT using FactGuard AI.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "http://localhost:3000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
+        
